@@ -1,52 +1,3 @@
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.
-Guion con IA listo: «Dos mundos, una misma lucha por sobrevivir»
-  escena 1/11 grabada (10.0 s)
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/srv/miovsnuestro/reels/fabrica.py", line 676, in <module>
-    print(fabricar(modo))
-          ^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/reels/fabrica.py", line 588, in fabricar
-    clips = grabar(g["escenas"], g["titular"], carpeta)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/reels/fabrica.py", line 465, in grabar
-    pg.wait_for_function("window.listo === true", timeout=120000)
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 21268, in wait_for_function
-    self._sync(
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/page.py", line 1609, in wait_for_function
-    return await self._main_frame.wait_for_function(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/frame.py", line 1209, in wait_for_function
-    result = await self._channel.waitForFunction(
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
-    raise e from None
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/srv/miovsnuestro/.venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.
-Guion con IA listo: «Dos mundos, un mismo valle»
-  escena 1/5 grabada (10.0 s, cargó en 7 s, 240 fotogramas: paso 0.04 s + captura 2.86 s por fotograma, 11.8 min)
-  escena 2/5 grabada (6.8 s, cargó en 4 s, 162 fotogramas: paso 0.07 s + captura 4.93 s por fotograma, 13.6 min)
-  escena 3/5 grabada (10.0 s, cargó en 5 s, 240 fotogramas: paso 0.07 s + captura 8.85 s por fotograma, 35.8 min)
-  escena 4/5 grabada (9.2 s, cargó en 12 s, 221 fotogramas: paso 0.10 s + captura 7.17 s por fotograma, 27.0 min)
-  escena 5/5 grabada (8.5 s, cargó en 11 s, 203 fotogramas: paso 0.08 s + captura 10.91 s por fotograma, 37.4 min)
-Reel 13 v1: 47 s, montado en 127.1 min (voz 0.1, grabación 125.6, montaje 1.0, comprobación 0.3)
-/srv/miovsnuestro/reels/salida/reel_13_v1.mp4
 Guion con IA listo: «Dos sociedades, un mundo, valores opuestos»
   escena 1/5 grabada (10.0 s, cargó en 16 s, 240 fotogramas: paso 0.06 s + captura 4.82 s por fotograma, 19.8 min)
   escena 2/5 grabada (9.6 s, cargó en 5 s, 230 fotogramas: paso 0.06 s + captura 3.96 s por fotograma, 15.5 min)
@@ -58,3 +9,52 @@ Reel 14 v1: 52 s, montado en 97.7 min (voz 0.1, grabación 96.9, montaje 0.6, co
 Guion con IA listo: «Año 5: ingenio y pérdida en paralelo»
   escena 1/11 grabada (7.7 s, cargó en 15 s, 186 fotogramas: paso 0.12 s + captura 20.76 s por fotograma, 65.0 min)
   escena 2/11 grabada (9.6 s, cargó en 6 s, 230 fotogramas: paso 0.14 s + captura 30.04 s por fotograma, 115.8 min)
+  escena 3/11 grabada (8.5 s, cargó en 10 s, 204 fotogramas: paso 0.19 s + captura 30.12 s por fotograma, 103.3 min)
+  escena 4/11 grabada (8.2 s, cargó en 7 s, 197 fotogramas: paso 0.15 s + captura 29.97 s por fotograma, 99.0 min)
+  escena 5/11 grabada (8.0 s, cargó en 9 s, 193 fotogramas: paso 0.13 s + captura 17.86 s por fotograma, 58.1 min)
+  escena 6/11 grabada (7.8 s, cargó en 24 s, 186 fotogramas: paso 0.14 s + captura 24.23 s por fotograma, 76.0 min)
+  escena 7/11 grabada (7.8 s, cargó en 4 s, 187 fotogramas: paso 0.12 s + captura 19.23 s por fotograma, 60.4 min)
+  escena 8/11 grabada (8.2 s, cargó en 11 s, 196 fotogramas: paso 0.11 s + captura 21.31 s por fotograma, 70.2 min)
+  escena 9/11 grabada (8.2 s, cargó en 14 s, 196 fotogramas: paso 0.10 s + captura 15.58 s por fotograma, 51.5 min)
+  escena 10/11 grabada (8.1 s, cargó en 8 s, 195 fotogramas: paso 0.12 s + captura 20.20 s por fotograma, 66.2 min)
+  escena 11/11 grabada (8.3 s, cargó en 8 s, 200 fotogramas: paso 0.09 s + captura 15.08 s por fotograma, 50.7 min)
+Reel 15 v1: 93 s, montado en 818.5 min (voz 0.3, grabación 816.2, montaje 1.6, comprobación 0.3)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/srv/miovsnuestro/reels/fabrica.py", line 755, in <module>
+    print(fabricar(modo))
+          ^^^^^^^^^^^^^^
+  File "/srv/miovsnuestro/reels/fabrica.py", line 693, in fabricar
+    enviar_para_aprobar(reel_id, salida, texto + aviso, tipo, version)
+  File "/srv/miovsnuestro/reels/fabrica.py", line 704, in enviar_para_aprobar
+    bot.enviar_video(ruta, f"Reel {tipo} nº {reel_id} (versión {version})\n\n{texto}", botones)
+  File "/srv/miovsnuestro/bot.py", line 53, in enviar_video
+    with urllib.request.urlopen(req, timeout=300) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 413: Request Entity Too Large
+Guion con IA listo: «Primer contacto: todavía no»
+  escena 1/5 grabada (8.3 s, cargó en 6 s, 200 fotogramas: paso 0.06 s + captura 10.83 s por fotograma, 36.4 min)
+  escena 2/5 grabada (8.3 s, cargó en 6 s, 198 fotogramas: paso 0.16 s + captura 28.14 s por fotograma, 93.5 min)
+  escena 3/5 grabada (6.7 s, cargó en 6 s, 160 fotogramas: paso 0.18 s + captura 32.18 s por fotograma, 86.4 min)
+  escena 4/5 grabada (7.9 s, cargó en 4 s, 190 fotogramas: paso 0.11 s + captura 16.29 s por fotograma, 52.0 min)
+  escena 5/5 grabada (8.0 s, cargó en 13 s, 193 fotogramas: paso 0.12 s + captura 20.96 s por fotograma, 68.1 min)
+Reel 16 v1: 42 s, montado en 338.0 min (voz 0.1, grabación 336.5, montaje 1.1, comprobación 0.2)
+/srv/miovsnuestro/reels/salida/reel_16_v1.mp4

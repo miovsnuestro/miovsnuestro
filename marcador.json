@@ -2,238 +2,249 @@
  "charla": {
   "A": [
    {
-    "dia": 283,
+    "dia": 312,
+    "fase": "tarde",
+    "de": 17,
+    "nombre": "Noa",
+    "texto": "Voy a buscar fibra y frutos. Que no falte en casa.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 312,
+    "fase": "tarde",
+    "de": 9,
+    "nombre": "Sabela",
+    "texto": "Voy a por barro a la orilla. Necesito arcilla para mi cuenco.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 312,
+    "fase": "tarde",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy a por barro a la orilla, que sin barro no hay cuenco.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 312,
+    "fase": "tarde",
+    "de": 5,
+    "nombre": "Pablo",
+    "texto": "Con el cesto grande atado al palo largo probaré en el río, a ver si esta vez saco pescado para ahumar.",
+    "accion": "pescar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
     "fase": "mañana",
     "de": 5,
     "nombre": "Pablo",
-    "texto": "Otro día más al barro. Esta vez lo dejaré más tiempo en el fuego.",
+    "texto": "Con este cesto de boca estrecha, el pez entra y ya no sale. Así no dependeré de la red cada vez que baje el río.",
     "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "mañana",
     "de": 13,
     "nombre": "Xabier 2",
-    "texto": "Voy a por fibra, que me hace falta para atar el aro al palo.",
+    "texto": "Voy a por fibra y ramas. Sin fibra no hay cesto ni red que valga.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "mañana",
-    "de": 7,
-    "nombre": "Telmo",
-    "texto": "Voy a por fibra, que sin ella no hay cestos ni redes.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mañana",
-    "de": 19,
-    "nombre": "Carla",
-    "texto": "Voy a acabar el hoyo para guardar la comida de todos. Necesito madera; talaré primero.",
-    "accion": "construir",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mañana",
-    "de": 9,
-    "nombre": "Sabela",
-    "texto": "Voy a por frutos y raíces antes de que apriete el sol.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 19,
-    "nombre": "Carla",
-    "texto": "Voy a por madera. Llevo dos días queriendo acabar el hoyo y no tengo con qué.",
-    "accion": "talar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 13,
-    "nombre": "Xabier 2",
-    "texto": "Voy a por fibras y frutos, que falta hace.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 15,
-    "nombre": "Roi",
-    "texto": "Voy a comer algo de pescado, que ando con muy poca energía.",
-    "accion": "comer",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
     "de": 11,
     "nombre": "Breogán",
-    "texto": "Voy a por fibra y frutos con el palo nuevo.",
-    "accion": "recolectar",
+    "texto": "Voy a por barro al río. Si lo cuezo bien, tendremos dónde guardar agua y comida sin que se pierda.",
+    "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "mediodía",
+    "dia": 313,
+    "fase": "mañana",
     "de": 9,
     "nombre": "Sabela",
-    "texto": "Voy a la orilla a por barro. Con barro bueno podré hacer un cuenco sin cesto.",
+    "texto": "Voy a la orilla a por barro. Llevo días queriendo un cuenco solo de barro y me falta arcilla.",
     "accion": "extraer_arcilla",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
+    "fase": "mañana",
+    "de": 17,
+    "nombre": "Noa",
+    "texto": "Voy a por fibras y algún fruto al bosque, que la bolsa de piel va a necesitar hilo.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 17,
+    "nombre": "Noa",
+    "texto": "Voy a por fibras y raíces. Necesito fibra para coser pieles.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 1,
+    "nombre": "Alba",
+    "texto": "Voy a buscar fibra y ramas por aquí. Con lo que junte, ato los cestos trampa.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 5,
+    "nombre": "Pablo",
+    "texto": "Voy a por fibra y ramas, que sin materiales no hay cesto ni pesca.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy a por barro al río. Con barro bien amasado haré un cuenco que aguante el fuego.",
+    "accion": "extraer_arcilla",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 9,
+    "nombre": "Sabela",
+    "texto": "Voy a la orilla a buscar barro. Que hoy sí.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 3,
+    "nombre": "Xabier",
+    "texto": "Voy a por frutos y fibra, que la tarde está buena.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
     "fase": "mediodía",
     "de": 7,
     "nombre": "Telmo",
-    "texto": "Xabier, tengo pescado seco de sobra. Te doy diez piezas por fibra. Así tú comes y yo termino mi cesto.",
-    "accion": "intercambiar",
-    "a": 13,
-    "a_nombre": "Xabier 2",
-    "a_lado": "A"
-   },
-   {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 13,
-    "nombre": "Xabier 2",
-    "texto": "Con este palo largo podré llegar al agua honda desde la orilla.",
-    "accion": "inventar",
+    "texto": "Voy a calar la red honda entre dos palos en el río. Con lo que saque, tengo pescado de sobra para secar y guardar.",
+    "accion": "pescar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "tarde",
     "de": 1,
     "nombre": "Alba",
-    "texto": "Otra vez. Esta vez mojo la fibra antes de atar, que aprieta más al secarse.",
-    "accion": "inventar",
+    "texto": "Voy a por fibra y raíces antes de que se haga de noche.",
+    "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "tarde",
     "de": 9,
     "nombre": "Sabela",
-    "texto": "Voy a buscar frutos y raíces antes de que anochezca.",
-    "accion": "recolectar",
+    "texto": "Voy a la orilla a por barro. Llevo días queriendo un cuenco solo de barro y me falta arcilla.",
+    "accion": "extraer_arcilla",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 11,
-    "nombre": "Breogán",
-    "texto": "Con esto en la espalda podré subir a los árboles con las manos libres.",
-    "accion": "inventar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 5,
-    "nombre": "Pablo",
-    "texto": "Con ramas y barro puedo hacer algo que aguante el agua. Lo pruebo.",
-    "accion": "inventar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 7,
-    "nombre": "Telmo",
-    "texto": "Voy a por fibra y ramas. Sin fibra no hay cesto que valga.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 15,
-    "nombre": "Roi",
-    "texto": "Voy a sentarme un rato. No puedo ni con mis huesos.",
-    "accion": "descansar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
+    "dia": 313,
     "fase": "tarde",
     "de": 19,
     "nombre": "Carla",
-    "texto": "Voy a por madera, que sin ella no hay hoyo ni nada.",
-    "accion": "talar",
+    "texto": "Con esta red sacaremos más pescado del río, y luego lo repartimos como siempre.",
+    "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 13,
-    "nombre": "Xabier 2",
-    "texto": "Voy a por fibra, que la necesito para atar bien la red al palo.",
+    "dia": 313,
+    "fase": "tarde",
+    "de": 5,
+    "nombre": "Pablo",
+    "texto": "Voy a por fibra y ramas; sin materiales no hay cesto ni red.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 1,
-    "nombre": "Alba",
-    "texto": "Voy a por madera. Sin palos no hay armazón ni refugio que valga.",
-    "accion": "talar",
+    "dia": 313,
+    "fase": "tarde",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy a bajar al río a por barro. Con mis manos y un poco de fuego haré un cuenco que aguante el calor, para guardar agua y comida sin que se derrame.",
+    "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
+    "fase": "mañana",
+    "de": 7,
+    "nombre": "Telmo",
+    "texto": "Voy a calar la red honda en el río. El pescado se está acabando en el ahumadero.",
+    "accion": "pescar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
     "fase": "mañana",
     "de": 9,
     "nombre": "Sabela",
@@ -244,199 +255,188 @@
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
     "fase": "mañana",
-    "de": 19,
-    "nombre": "Carla",
-    "texto": "Voy a por frutos y raíces antes de que suba el sol.",
-    "accion": "recolectar",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy al río a por barro. Harto estoy de que me falte arcilla cada vez que quiero hacer un cuenco.",
+    "accion": "extraer_arcilla",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
     "fase": "mañana",
-    "de": 15,
-    "nombre": "Roi",
-    "texto": "Voy a por fibras y raíces, que la bolsa está vacía y hay que llenarla.",
-    "accion": "recolectar",
+    "de": 17,
+    "nombre": "Noa",
+    "texto": "Voy al río, que el ahumadero está vacío y hay que llenarlo.",
+    "accion": "pescar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
     "fase": "mañana",
-    "de": 3,
-    "nombre": "Xabier",
-    "texto": "Voy a por frutos y raíces. Hay que llenar la cesta antes de que apriete el sol.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 5,
-    "nombre": "Pablo",
-    "texto": "Voy a buscar fibra y lo que se pueda comer antes de que baje el sol.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 19,
-    "nombre": "Carla",
-    "texto": "Voy a buscar frutos y raíces antes de que se haga tarde.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
     "de": 13,
     "nombre": "Xabier 2",
-    "texto": "Voy a buscar fibra y raíces antes de que se acabe el día.",
-    "accion": "recolectar",
+    "texto": "Necesito madera para el cesto trampa grande. Al bosque.",
+    "accion": "talar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 9,
-    "nombre": "Sabela",
-    "texto": "Voy a buscar comida y algo de barro en la orilla.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
+    "dia": 314,
+    "fase": "mañana",
     "de": 1,
     "nombre": "Alba",
-    "texto": "Voy a colgar mi cuenco sobre el fuego con unas horquetas. Así podré calentar la comida sin quemarme las manos.",
-    "accion": "inventar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 15,
-    "nombre": "Roi",
-    "texto": "Voy a por fibra, que ando justo y con ella se trenza de todo.",
+    "texto": "Voy a por fibras y ramas. Necesito muchas para mis cestos.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
     "fase": "mediodía",
-    "de": 7,
-    "nombre": "Telmo",
-    "texto": "Voy a hacerme otro cesto hondo con barro cocido. Con lo que tengo me llega, y así guardo mejor el pescado.",
+    "de": 19,
+    "nombre": "Carla",
+    "texto": "Voy a trenzar una red bien tupida con la fibra que tengo. Cuanto más pescado saquemos, mejor para todos.",
     "accion": "fabricar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 1,
+    "nombre": "Alba",
+    "texto": "¡Vamos a por fibra! Que sin fibra no hay red ni cesto que valga.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 9,
+    "nombre": "Sabela",
+    "texto": "Voy a buscar barro por la orilla, que aquí no encuentro arcilla para mi cuenco.",
+    "accion": "explorar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy al río a por barro. Llevo días fallando por no tener arcilla.",
+    "accion": "extraer_arcilla",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
     "fase": "mediodía",
     "de": 3,
     "nombre": "Xabier",
-    "texto": "Voy a por frutos y raíces, que la despensa está corta.",
+    "texto": "Voy a por frutos y raíces. Con el hambre que llevo, algo tengo que llevar a la boca.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 1,
-    "nombre": "Alba",
-    "texto": "Voy a por madera. Con palos secos podré atar el armazón y acabar de una vez el ahumador.",
-    "accion": "talar",
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 13,
+    "nombre": "Xabier 2",
+    "texto": "Voy a por fibra y ramas. Me hace falta para acabar el cesto trampa.",
+    "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 7,
+    "nombre": "Telmo",
+    "texto": "Voy a calar la red honda en el río. El pescado se guarda bien ahumado y tengo con qué cambiarlo luego.",
+    "accion": "pescar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 17,
+    "nombre": "Noa",
+    "texto": "Voy a por frutos y raíces, que la despensa está baja.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
     "fase": "tarde",
     "de": 7,
     "nombre": "Telmo",
-    "texto": "Voy a por fibra, que tengo los cestos a medias y sin fibra no hay nada.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 13,
-    "nombre": "Xabier 2",
-    "texto": "Voy a probar otra vez lo del palo y el aro. Esta vez mojaré la fibra para que apriete al secarse.",
+    "texto": "Voy a probar una cosa con barro y ramas, a ver si aguanta mejor el pescado.",
     "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
+    "dia": 314,
     "fase": "tarde",
-    "de": 11,
-    "nombre": "Breogán",
-    "texto": "Voy a por fibra y frutos antes de que anochezca.",
+    "de": 19,
+    "nombre": "Carla",
+    "texto": "Voy a por fibra, que con la red nueva me hace falta para remendarla y para más trampas.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 15,
-    "nombre": "Roi",
-    "texto": "Necesito un techo para mí. Con palos clavados en el suelo y ramas encima, algo sencillo.",
-    "accion": "construir_refugio",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 19,
-    "nombre": "Carla",
-    "texto": "Voy a por más madera. Sin madera no hay nada.",
-    "accion": "talar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
+    "dia": 314,
     "fase": "tarde",
     "de": 5,
     "nombre": "Pablo",
-    "texto": "Voy a la orilla a por barro. Con barro se hacen cuencos, y los cuencos guardan la comida.",
-    "accion": "extraer_arcilla",
+    "texto": "Voy a por fibras y raíces. Sin fibra no hay red ni cesto que valga.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 11,
+    "nombre": "Breogán",
+    "texto": "Voy a bajar al río a por barro. Con mis manos y paciencia haré un cuenco que aguante el fuego.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 9,
+    "nombre": "Sabela",
+    "texto": "Voy a juntar fibra y de paso mirar si encuentro barro en la orilla.",
+    "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
@@ -444,450 +444,450 @@
   ],
   "B": [
    {
-    "dia": 282,
-    "fase": "tarde",
-    "de": 4,
-    "nombre": "Roi",
-    "texto": "Esto pa'l almacén. Que no falte pa nadie.",
-    "accion": "depositar",
+    "dia": 312,
+    "fase": "mediodía",
+    "de": 18,
+    "nombre": "Eva",
+    "texto": "Las ramas secas se quiebran. Si las mojo y las unto con barro, quizá aguanten el tejido.",
+    "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 282,
+    "dia": 312,
     "fase": "tarde",
-    "de": 20,
-    "nombre": "Mar",
-    "texto": "Xiana, empuja despacio. Yo sujeto la cuerda y miro las marcas del agua. Si el armazón aguanta con carga, esta tarde lo mostramos a todos, como dijimos. Nadie se",
-    "accion": "hablar",
-    "a": 2,
-    "a_nombre": "Xiana",
-    "a_lado": "B"
+    "de": 8,
+    "nombre": "Uxío 2",
+    "texto": "Voy a por fibra y raíces; el almacén anda bajo de fibra y quiero acabar mi techo.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
    },
    {
-    "dia": 282,
+    "dia": 312,
     "fase": "tarde",
     "de": 12,
     "nombre": "Rubén",
-    "texto": "Voy a hacer otra vasija grande y honda. Cuanta más agua fresca tengamos a la sombra, mejor para todos.",
-    "accion": "fabricar",
+    "texto": "Voy a buscar frutos y raíces antes de que anochezca.",
+    "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 312,
+    "fase": "tarde",
+    "de": 18,
+    "nombre": "Eva",
+    "texto": "Voy a probar una cesta con tapa, que así la comida va tapada y no se me cae",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 312,
+    "fase": "tarde",
+    "de": 20,
+    "nombre": "Mar",
+    "texto": "Voy a coger un poco de fibra del almacén. Con lo que me sobra de antes y esto, podré atar la red a los palos.",
+    "accion": "tomar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 312,
+    "fase": "tarde",
+    "de": 4,
+    "nombre": "Roi",
+    "texto": "Otra vez con la losa. Pero esta vez la meto en un hoyo, que así no se vuelca.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
     "fase": "mañana",
     "de": 20,
     "nombre": "Mar",
-    "texto": "Xiana, el armazón aguantó ayer con las dos y con carga. Hoy quiero enseñarlo a todos, que lo vean flotar y aprendan a atarlo. Lo que aguanta es de todas, como d",
-    "accion": "hablar",
-    "a": 2,
-    "a_nombre": "Xiana",
-    "a_lado": "B"
-   },
-   {
-    "dia": 283,
-    "fase": "mañana",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "Mar, me alegro de que aguantara con carga. Enséñalo a todos, sí. Y que cada uno ate un nudo con sus manos, que así no se olvida. Yo llevo el armazón a la orilla",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 283,
-    "fase": "mañana",
-    "de": 4,
-    "nombre": "Roi",
-    "texto": "Voy a por fibra y frutos. El almacén baja de fibra no está, pero nunca sobra.",
+    "texto": "Voy a por fibra y frutos, que hace falta en el almacén.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "mañana",
-    "de": 8,
-    "nombre": "Uxío 2",
-    "texto": "Voy a buscar frutos y raíces para el almacén. Hay que llenarlo antes de que llegue el frío.",
-    "accion": "recolectar",
+    "de": 12,
+    "nombre": "Rubén",
+    "texto": "Si cociéramos muchas vasijas de golpe, ahorraríamos leña y tiempo. Lo probaré con una losa y brasas debajo.",
+    "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "Mar, hoy es el día. Llevemos el armazón a la orilla y que lo vean todos. Que suba Uxío, que suba Eva, que lo toquen. Lo que aguanta es de todas.",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
+    "dia": 313,
+    "fase": "mañana",
     "de": 14,
     "nombre": "Iago",
-    "texto": "Voy a por madera. Llevo días queriendo hacer el hoyo fresco y siempre me falta.",
+    "texto": "Voy a por madera, que llevo días sin poder construir nada por falta de ella.",
     "accion": "talar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 8,
-    "nombre": "Uxío 2",
-    "texto": "Voy a por frutos y raíces, que Eva tiene el hambre bajo y hay que llenar el almacén.",
+    "dia": 313,
+    "fase": "mañana",
+    "de": 2,
+    "nombre": "Xiana",
+    "texto": "Voy a por fibras y raíces. La vela necesita más fibra y yo tengo que poner mi parte.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 20,
-    "nombre": "Mar",
-    "texto": "¡Vamos, Xiana! Llevémoslo a la orilla entre las dos. Que Uxío y Eva lo toquen y hasta que se suban. Lo que aguanta es de todas, y lo que hoy aprendamos, mañana",
-    "accion": "hablar",
-    "a": 2,
-    "a_nombre": "Xiana",
-    "a_lado": "B"
+    "dia": 313,
+    "fase": "mañana",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Voy a por fibras y frutos antes de que el sol apriete.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
    },
    {
-    "dia": 283,
+    "dia": 313,
     "fase": "mediodía",
-    "de": 6,
-    "nombre": "Uxío",
-    "texto": "Necesitamos más sitios frescos para guardar la comida de todos. Voy a hacer otro hoyo tapado.",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Voy a por fibra y frutos. Con lo que hay en el almacén, mejor no quedarnos quietos.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 4,
+    "nombre": "Roi",
+    "texto": "Ya está bien de que la piedra se me hunda. El barro, si lo cuezo bien fuerte, se queda duro y plano. Voy a hacer una losa con asas.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 8,
+    "nombre": "Uxío 2",
+    "texto": "Voy a por fibra y algo de comer. El almacén está bien, pero no quiero llegar con las manos vacías.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 18,
+    "nombre": "Eva",
+    "texto": "Voy a buscar frutos y raíces antes de que el sol apriete.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "mediodía",
+    "de": 12,
+    "nombre": "Rubén",
+    "texto": "Voy a probar otra vez lo de la losa con varias vasijas. Si sale, podremos cocer barro para todos de una vez.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 4,
+    "nombre": "Roi",
+    "texto": "Otra vez con la losa. Pero esta vez no la quiero plana del todo: le levanto un borde para que la grasa no se escape.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 2,
+    "nombre": "Xiana",
+    "texto": "Voy a por fibras y algún fruto. La vela necesita más fibra y hay que llenar el almacén.",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 20,
+    "nombre": "Mar",
+    "texto": "Voy a probar una vasija doble que aguante fresca junto al fuego. Si sale, todos tendremos agua buena en los días de calor.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Mar, Rubén, quiero probar algo con las vasijas del hoyo. Si sale, tendremos agua fresca todo el verano.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 18,
+    "nombre": "Eva",
+    "texto": "Voy a probar otra vez con la cesta honda. Esta vez dos capas de ramas con barro en medio.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 313,
+    "fase": "tarde",
+    "de": 14,
+    "nombre": "Iago",
+    "texto": "Voy a hacer un hueco fresco para guardar comida entre todos. Necesito madera del almacén.",
     "accion": "construir",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 12,
-    "nombre": "Rubén",
-    "texto": "Voy a por fibra y raíces. Hace falta llenar el almacén antes de que apriete el frío.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
-    "fase": "mediodía",
-    "de": 18,
-    "nombre": "Eva",
-    "texto": "Voy a buscar frutos y raíces, que hay que llenar el almacén antes de que apriete el frío.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 283,
+    "dia": 313,
     "fase": "tarde",
-    "de": 14,
-    "nombre": "Iago",
-    "texto": "Estoy muerto. Me tiendo un rato a la sombra.",
+    "de": 6,
+    "nombre": "Uxío",
+    "texto": "Estoy baldado. Me siento un rato al lado de la vasija y recupero el aliento.",
     "accion": "descansar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 8,
-    "nombre": "Uxío 2",
-    "texto": "Voy a por fibra y raíces, que en el almacén hay de todo pero conviene arrimar el hombro.",
+    "dia": 314,
+    "fase": "mañana",
+    "de": 4,
+    "nombre": "Roi",
+    "texto": "Ya he fallado muchas veces con la losa. Pero si le hago un borde, la grasa no se derrama al fuego.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "mañana",
+    "de": 6,
+    "nombre": "Uxío",
+    "texto": "Voy a por frutos y raíces. Lo que sobre, al almacén.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 12,
-    "nombre": "Rubén",
-    "texto": "Voy a por madera, que me hace falta para el hoyo tapado.",
-    "accion": "talar",
+    "dia": 314,
+    "fase": "mañana",
+    "de": 8,
+    "nombre": "Uxío 2",
+    "texto": "Voy a juntar leña para el almacén común.",
+    "accion": "construir",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "tarde",
+    "dia": 314,
+    "fase": "mañana",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Mar, ayer me quedé a medias con lo de enterrar las vasijas en fila. ¿Me ayudas a probarlo otra vez? Juntos lo sacamos.",
+    "accion": "hablar",
+    "a": 20,
+    "a_nombre": "Mar",
+    "a_lado": "B"
+   },
+   {
+    "dia": 314,
+    "fase": "mañana",
     "de": 20,
     "nombre": "Mar",
-    "texto": "Xabier, ven. Te enseño el armazón que flota. Se atan las vasijas a las ramas con fibra, así, y no se hunde. Pruébalo tú.",
-    "accion": "ensenar",
+    "texto": "Xabier, claro que te ayudo. Juntos lo sacamos, como dices. Enterrar las vasijas en fila puede guardar el agua fresca para todos, no solo para uno.",
+    "accion": "hablar",
     "a": 16,
     "a_nombre": "Xabier",
     "a_lado": "B"
    },
    {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 16,
-    "nombre": "Xabier",
-    "texto": "Voy a probar una vasija nueva, con dos bocas y un caño. Si sale, tendremos agua más fácil.",
+    "dia": 314,
+    "fase": "mañana",
+    "de": 2,
+    "nombre": "Xiana",
+    "texto": "Voy a por fibra y frutos, que hace falta para la vela",
+    "accion": "recolectar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 20,
+    "nombre": "Mar",
+    "texto": "Ya me falló una vez, pero sé dónde estaba el problema. Voy a probarlo otra vez, con más cuidado en la junta.",
     "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "¡Voy contigo, Mar! Que lo toquen todos, y que Uxío se suba primero si se atreve. Lo que hemos aprendido hoy que no se quede en nosotras dos.",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 283,
-    "fase": "tarde",
-    "de": 6,
-    "nombre": "Uxío",
-    "texto": "Ya van tres veces que me falta madera para el hoyo. Pues hoy voy al bosque y no vuelvo con las manos vacías.",
-    "accion": "talar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 20,
-    "nombre": "Mar",
-    "texto": "Voy a por frutos y fibras antes de que el sol apriete. Lo que sobre, al almacén.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 16,
-    "nombre": "Xabier",
-    "texto": "Voy a por frutos y raíces, que ando bajo de fuerzas.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 6,
-    "nombre": "Uxío",
-    "texto": "Voy a por madera. Tantos días queriendo hacer el hoyo y siempre me falta.",
-    "accion": "talar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 12,
-    "nombre": "Rubén",
-    "texto": "Voy a por fibra y raíces, que el almacén está bajo de comida fresca.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 14,
-    "nombre": "Iago",
-    "texto": "Voy a por madera. Sin madera no hay hoyo fresco ni refugio.",
-    "accion": "talar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 4,
-    "nombre": "Roi",
-    "texto": "Voy a por frutos y fibras, que el almacén siempre necesita.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mañana",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "Mar, hoy quiero enseñar a todos lo que hemos aprendido del armazón. Que lo sepan hacer ellos también.",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 284,
+    "dia": 314,
     "fase": "mediodía",
     "de": 18,
     "nombre": "Eva",
-    "texto": "Voy a buscar raíces y frutos por la orilla.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 12,
-    "nombre": "Rubén",
-    "texto": "Voy a acabar el hoyo fresco junto a las vasijas. Así el agua se queda fresca para todos.",
-    "accion": "construir",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "Mar, el armazón aguantó y ya lo vieron todos. Ahora pienso: si le ponemos una vela de fibras trenzadas y pieles, el viento nos llevará sin remar. ¿Lo probamos j",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 20,
-    "nombre": "Mar",
-    "texto": "¡Xiana, me gusta! Con pieles y fibras trenzadas el viento nos empujaría. Pero lo probamos entre todos: que lo vean y que cada uno diga lo suyo. Yo traigo fibra",
-    "accion": "hablar",
-    "a": 2,
-    "a_nombre": "Xiana",
-    "a_lado": "B"
-   },
-   {
-    "dia": 284,
-    "fase": "mediodía",
-    "de": 8,
-    "nombre": "Uxío 2",
-    "texto": "Voy a por frutos y fibra para el almacén común. Lo que sobra, para todos.",
-    "accion": "recolectar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 4,
-    "nombre": "Roi",
-    "texto": "Llevo bastante comida encima. Dejo veinte en el almacén común, que a Xabier le vi el hambre muy baja y aquí nadie debe pasar hambre.",
-    "accion": "depositar",
-    "a": null,
-    "a_nombre": null,
-    "a_lado": null
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 2,
-    "nombre": "Xiana",
-    "texto": "Mar, sí, probémoslo entre todos. Yo traigo pieles del almacén, que hay una. Pero antes que nadie se suba, atemos bien el armazón con fibra doble, no vaya a solt",
-    "accion": "hablar",
-    "a": 20,
-    "a_nombre": "Mar",
-    "a_lado": "B"
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 8,
-    "nombre": "Uxío 2",
-    "texto": "Voy a probar a colar el agua más despacio, con una tapa llena de agujeros finos entre las dos vasijas",
+    "texto": "Voy a probar otra vez con un cesto embarrado que aguante agua. Si sale, tendremos agua fresca sin gastar barro cocido.",
     "accion": "inventar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 18,
-    "nombre": "Eva",
-    "texto": "Voy a buscar raíces y frutos antes de que se haga de noche.",
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 12,
+    "nombre": "Rubén",
+    "texto": "Voy a buscar frutos y raíces, que el almacén se va llenando pero nunca sobra.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 14,
-    "nombre": "Iago",
-    "texto": "Voy a hacer un hoyo fresco junto a la sombra, para guardar comida de todos.",
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 6,
+    "nombre": "Uxío",
+    "texto": "Voy a hacer otro hoyo fresco tapado, que falta nos hace para guardar comida entre todos.",
     "accion": "construir",
     "a": null,
     "a_nombre": null,
     "a_lado": null
    },
    {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 20,
-    "nombre": "Mar",
-    "texto": "Xiana, sí, ata tú por un lado y yo por el otro, fibra doble en cada nudo. Y la vela la probamos con la piel esa del almacén, que si el viento la rompe, poca cos",
-    "accion": "hablar",
-    "a": 2,
-    "a_nombre": "Xiana",
-    "a_lado": "B"
-   },
-   {
-    "dia": 284,
-    "fase": "tarde",
-    "de": 6,
-    "nombre": "Uxío",
-    "texto": "A juntar ramas y frutos antes de que caiga la noche.",
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 2,
+    "nombre": "Xiana",
+    "texto": "Voy a por frutos y raíces, que el almacén tiene que estar lleno para todos.",
     "accion": "recolectar",
     "a": null,
     "a_nombre": null,
     "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "mediodía",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Mar, me alegra oírte. Enterramos las vasijas en fila, juntas, y las unimos con tubos para que el agua corra de una a otra. Así el agua se queda fresca y todos b",
+    "accion": "hablar",
+    "a": 20,
+    "a_nombre": "Mar",
+    "a_lado": "B"
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 14,
+    "nombre": "Iago",
+    "texto": "Voy a por leña. Ya van dos veces que me quedo sin madera para el horno.",
+    "accion": "talar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 4,
+    "nombre": "Roi",
+    "texto": "Ya he fallado muchas veces con la losa. Mejor pruebo otra cosa: barro apretado dentro de una cesta, que se seque al sol.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 2,
+    "nombre": "Xiana",
+    "texto": "Mar, ayúdame con las pieles. Entre las dos la vela saldrá.",
+    "accion": "inventar",
+    "a": null,
+    "a_nombre": null,
+    "a_lado": null
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 16,
+    "nombre": "Xabier",
+    "texto": "Mar, vamos otra vez con las vasijas enterradas. Yo pongo el barro y la fibra del almacén. Tú sujetas el tubo mientras yo sello.",
+    "accion": "hablar",
+    "a": 20,
+    "a_nombre": "Mar",
+    "a_lado": "B"
+   },
+   {
+    "dia": 314,
+    "fase": "tarde",
+    "de": 20,
+    "nombre": "Mar",
+    "texto": "Voy contigo, Xabier. Yo sujeto el tubo y tú sellas. Pero hagámoslo despacio: ayer se nos escapó el agua por la junta. Y lo que saquemos, para el almacén, que es",
+    "accion": "hablar",
+    "a": 16,
+    "a_nombre": "Xabier",
+    "a_lado": "B"
    }
   ]
  },
  "proyecto": "Mío vs Nuestro",
  "mundo": "pruebas",
- "dia": 284,
+ "dia": 314,
  "ano": 6,
  "epoca": "aldeas",
  "sociedades": {
@@ -897,26 +897,26 @@
    "color": "#1D9E75",
    "metricas": {
     "poblacion": 11,
-    "comida_total": 550,
-    "desigualdad_gini": 0.2,
-    "inventos": 105,
-    "inventos_propios": 105,
+    "comida_total": 688,
+    "desigualdad_gini": 0.11,
+    "inventos": 121,
+    "inventos_propios": 121,
     "inventos_aprendidos_de_la_otra": 0,
     "emigrantes_que_se_van": 0,
     "emigrantes_que_llegan": 0,
     "fase": "separadas",
-    "bienestar": 80,
+    "bienestar": 83,
     "con_refugio": 10,
-    "parejas": 3,
+    "parejas": 4,
     "intentos_invento": {
-     "intentos": 555,
-     "fallidos": 233,
-     "conseguidos": 125,
-     "sin_materiales": 165,
-     "rechazados": 9,
-     "aprendidos": 23
+     "intentos": 641,
+     "fallidos": 252,
+     "conseguidos": 148,
+     "sin_materiales": 201,
+     "rechazados": 12,
+     "aprendidos": 28
     },
-    "explorado": 787,
+    "explorado": 842,
     "territorio": 1360,
     "en_tierra_de_nadie": 0,
     "nacimientos": 0,
@@ -925,7 +925,7 @@
     "conflictos": 0,
     "emigrantes": 0
    },
-   "cronica": "La jornada 284 en «Los del Mío» transcurrió sin sobresaltos, marcada por el ritmo constante de las tareas asignadas al amanecer. Se observó a los grupos de trabajo repartidos entre el mantenimiento de los huertos y la reparación de los canales de riego, sin que se registraran disputas por los turnos. Al caer la noche, el recuento de provisiones confirmó que la producción del día bastaba para cubrir las raciones previstas, y los miembros se retiraron a sus refugios en silencio.",
+   "cronica": "En el día 314, Telmo presentó ante los suyos un cesto hondo cuya pared exterior estaba cubierta de barro, dejando el interior sin protección para contener granos y frutos. Los vecinos observaron el objeto sin alarma, aunque algunos señalaron que el barro se desprendía al moverlo con brusquedad. Al cierre de la jornada, el cesto quedó junto a los otros recipientes del almacén común, a la espera de probar su utilidad en las próximas cosechas.",
    "inventos": [
     {
      "nombre": "palo con piedras atadas",
@@ -3256,6 +3256,375 @@
      ],
      "modelo": "objeto:cesta",
      "descripcion": "Un palo con un cesto en un extremo, con tiras de fibra atadas para colgarlo de la espalda."
+    },
+    {
+     "nombre": "cesto con barro y hierba secado al sol",
+     "categoria": "recipiente",
+     "dia": 285,
+     "inventor": "Noa",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.3
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto de ramas trenzadas con una capa gruesa de barro mezclado con hierba seca, secado al sol, que le da rigidez y resistencia."
+    },
+    {
+     "nombre": "red de fibra entre palos largos",
+     "categoria": "herramienta",
+     "dia": 291,
+     "inventor": "Pablo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "pescar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.5
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Dos palos largos de madera con una red de fibra trenzada tensada entre ellos, formando un rectángulo que se sumerge en el agua."
+    },
+    {
+     "nombre": "cesto hondo con asas atado a palo largo",
+     "categoria": "herramienta",
+     "dia": 292,
+     "inventor": "Alba",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "pescar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.2
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto hondo con asas firmemente atado al extremo de un palo largo mediante tiras de fibra secas y tensas."
+    },
+    {
+     "nombre": "palo con cesto doble ahumador atado con ",
+     "categoria": "herramienta",
+     "dia": 294,
+     "inventor": "Breogán",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "recolectar",
+       "valor": 1.2
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "recolectar",
+       "valor": 0.1
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Un palo largo con una piedra afilada en un extremo y un cesto doble atado cerca del otro, con tiras de fibra secas y apretadas."
+    },
+    {
+     "nombre": "red tupida entre dos palos largos",
+     "categoria": "herramienta",
+     "dia": 294,
+     "inventor": "Telmo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.5
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Una red de fibra con malla pequeña, atada a dos palos largos que se clavan en el lecho del río."
+    },
+    {
+     "nombre": "cesto hondo con asas atado a palo largo ",
+     "categoria": "herramienta",
+     "dia": 296,
+     "inventor": "Alba",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.2
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Un palo largo con un cesto hondo con asas atado firmemente con tiras de piel secas y encogidas."
+    },
+    {
+     "nombre": "palo con dos cestos hondos",
+     "categoria": "herramienta",
+     "dia": 297,
+     "inventor": "Alba",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.4
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Un palo largo que descansa sobre los hombros, con un cesto hondo colgando de cada extremo mediante tiras de piel y fibra trenzada."
+    },
+    {
+     "nombre": "cesto doble ahumador con barro por dentr",
+     "categoria": "recipiente",
+     "dia": 298,
+     "inventor": "Breogán",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "fabricar",
+       "valor": 1.2
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto doble de ramas trenzadas con una capa de barro seco en su interior."
+    },
+    {
+     "nombre": "cesto hondo con barro seco por dentro pa",
+     "categoria": "recipiente",
+     "dia": 298,
+     "inventor": "Pablo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "pescar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": "pescar",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto hondo de ramas verdes trenzadas con fibra, con una capa de barro seco en el interior que sella las rendijas."
+    },
+    {
+     "nombre": "red de corriente con boca abierta",
+     "categoria": "herramienta",
+     "dia": 299,
+     "inventor": "Pablo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "pescar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.5
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Dos palos largos clavados en la orilla con una red de fibra tensada entre ellos, con la boca abierta hacia la corriente."
+    },
+    {
+     "nombre": "cuenco con agujero atado con tiras mojad",
+     "categoria": "herramienta",
+     "dia": 304,
+     "inventor": "Alba",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "recolectar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "alcance",
+       "objetivo": null,
+       "valor": 2.0
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cuenco de barro con un agujero en el centro, atado firmemente a un palo largo mediante tiras de fibra que se han secado y encogido, asegurando la unión."
+    },
+    {
+     "nombre": "cesto grande con barro y tapa de piel pa",
+     "categoria": "recipiente",
+     "dia": 307,
+     "inventor": "Telmo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.7
+      },
+      {
+       "tipo": "defensa",
+       "objetivo": "comida",
+       "valor": 0.5
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto grande de ramas trenzadas, recubierto de barro por dentro y por fuera, con una tapa de piel atada con tiras."
+    },
+    {
+     "nombre": "cesto grande con barro y asa larga",
+     "categoria": "recipiente",
+     "dia": 308,
+     "inventor": "Pablo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Cesto grande y hondo de ramas trenzadas, con interior sellado de barro seco y un asa larga de fibra para llevarlo al hombro."
+    },
+    {
+     "nombre": "pescado colgado al humo",
+     "categoria": "fuego_y_cocina",
+     "dia": 308,
+     "inventor": "Noa",
+     "origen": null,
+     "antes": [],
+     "tipo": "tecnica",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "pescado",
+       "valor": 0.7
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.2
+      }
+     ],
+     "modelo": "estructura:hoguera",
+     "descripcion": "Un armazón de ramas sobre el fuego con trozos de pescado colgando de tiras de fibra, envueltos en humo."
+    },
+    {
+     "nombre": "cesto grande con barro atado a palo larg",
+     "categoria": "herramienta",
+     "dia": 311,
+     "inventor": "Pablo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "pescar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "pescar",
+       "valor": 1.3
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto grande de barro con asa larga, atado firmemente a un palo largo mediante tiras de fibra mojadas dispuestas en cruz."
+    },
+    {
+     "nombre": "cesto hondo con barro por fuera y por de",
+     "categoria": "recipiente",
+     "dia": 314,
+     "inventor": "Telmo",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "pescar",
+       "valor": 0.3
+      },
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.2
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto hondo de ramas trenzadas, con una capa de barro secado al sol tanto en el interior como en el exterior, de color terroso y textura lisa."
     }
    ],
    "epoca": "aldeas",
@@ -3268,24 +3637,24 @@
    "color": "#D85A30",
    "metricas": {
     "poblacion": 9,
-    "comida_total": 367,
+    "comida_total": 456,
     "desigualdad_gini": 0.31,
-    "inventos": 219,
-    "inventos_propios": 219,
+    "inventos": 252,
+    "inventos_propios": 252,
     "inventos_aprendidos_de_la_otra": 0,
     "emigrantes_que_se_van": 0,
     "emigrantes_que_llegan": 0,
     "fase": "separadas",
-    "bienestar": 78,
-    "con_refugio": 6,
-    "parejas": 0,
+    "bienestar": 75,
+    "con_refugio": 7,
+    "parejas": 1,
     "intentos_invento": {
-     "intentos": 863,
-     "fallidos": 371,
-     "conseguidos": 260,
-     "sin_materiales": 173,
-     "rechazados": 47,
-     "aprendidos": 12
+     "intentos": 1008,
+     "fallidos": 419,
+     "conseguidos": 298,
+     "sin_materiales": 218,
+     "rechazados": 60,
+     "aprendidos": 13
     },
     "explorado": 680,
     "territorio": 1360,
@@ -3296,7 +3665,7 @@
     "conflictos": 0,
     "emigrantes": 0
    },
-   "cronica": "En el día 284, Rubén dedicó la jornada a excavar un hoyo fresco y lo cubrió con ramas y tierra para ocultarlo. Iago, por su parte, también cavó un hoyo fresco, pero con la intención declarada de almacenar comida para el conjunto del grupo. Ambos trabajos se realizaron en paralelo, sin que ninguno de los dos interrumpiera la labor del otro.",
+   "cronica": "En la sociedad «Los del Nuestro», Eva presentó un cesto de agua fresca, un recipiente que permite mantener el agua a menor temperatura durante más tiempo. Uxío 2, por su parte, armó un haz de leña atado, facilitando el transporte de ramas y troncos hacia los fogones comunes. Ambos objetos fueron recibidos con interés por los vecinos, que los incorporaron de inmediato a sus tareas diarias.",
    "inventos": [
     {
      "nombre": "piedra con mango",
@@ -8068,6 +8437,718 @@
      ],
      "modelo": "objeto:vasija",
      "descripcion": "Una vasija honda de barro con fibra, con una tapa que encaja en la boca y se ata con cuerda."
+    },
+    {
+     "nombre": "vasija doble con tubo y agua fresca",
+     "categoria": "recipiente",
+     "dia": 285,
+     "inventor": "Uxío 2",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.2
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": null,
+       "valor": 0.1
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Dos vasijas de barro conectadas por un tubo que pasa por un hoyo con agua fresca; el agua sale fría por un caño inferior."
+    },
+    {
+     "nombre": "cesto de barro con agujeros para colar a",
+     "categoria": "recipiente",
+     "dia": 286,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "recolectar",
+       "valor": 1.0
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un cesto de barro con pequeños agujeros en el fondo y fibras entremezcladas para darle resistencia."
+    },
+    {
+     "nombre": "cesto colador sobre vasija ancha",
+     "categoria": "recipiente",
+     "dia": 286,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "recolectar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto de barro con agujeros en el fondo, apoyado sobre la boca de una vasija grande de barro; el agua turbia se vierte en el cesto y cae clara a la vasija."
+    },
+    {
+     "nombre": "armazón de ramas para la espalda",
+     "categoria": "herramienta",
+     "dia": 286,
+     "inventor": "Uxío",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Un armazón de ramas rectas atadas con fibra, con forma de cesta grande abierta por arriba y dos tiras de fibra para colgar de los hombros."
+    },
+    {
+     "nombre": "vasija doble con agua entre paredes y ba",
+     "categoria": "recipiente",
+     "dia": 289,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija doble con paredes de barro y fibra, con agua entre las dos paredes para mantener fresco el contenido."
+    },
+    {
+     "nombre": "hoyo ahumador con losa",
+     "categoria": "fuego_y_cocina",
+     "dia": 290,
+     "inventor": "Rubén",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.8
+      }
+     ],
+     "modelo": "estructura:horno",
+     "descripcion": "Un hoyo en el suelo con brasas en el fondo, carne colgada en la parte superior y una losa de piedra como tapa, con ramas verdes y fibra para sellar."
+    },
+    {
+     "nombre": "vasija con dos bocas y piedra que se lev",
+     "categoria": "recipiente",
+     "dia": 290,
+     "inventor": "Uxío 2",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "agua",
+       "valor": 0.5
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Vasija de barro cocido con una boca ancha arriba y un caño lateral, con una piedra lisa dentro que tapa el agujero del caño y se levanta con un palo."
+    },
+    {
+     "nombre": "vasija doble con agujero pequeño y tapa ",
+     "categoria": "recipiente",
+     "dia": 290,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Dos vasijas de barro, una dentro de otra; la interior tiene un agujero pequeño en el fondo y la exterior es más ancha; se tapa con una tapa agujereada."
+    },
+    {
+     "nombre": "vasija doble con agua entre paredes y ta",
+     "categoria": "recipiente",
+     "dia": 292,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.5
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija grande de barro con doble pared y una tapadera de barro encajada y atada con cuerda."
+    },
+    {
+     "nombre": "cruz para colgar carne en el humo",
+     "categoria": "fuego_y_cocina",
+     "dia": 293,
+     "inventor": "Rubén",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "cazar",
+       "valor": 1.1
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": null,
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Una cruz de ramas atadas con fibra, colocada sobre la losa del hoyo ahumador, con tiras de fibra para colgar la carne."
+    },
+    {
+     "nombre": "vasija doble con agua fresca para conser",
+     "categoria": "recipiente",
+     "dia": 293,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.7
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija de barro cocido con doble pared, con un hueco entre ambas lleno de agua fresca y una tapa que encaja."
+    },
+    {
+     "nombre": "techo doble con palo central",
+     "categoria": "vivienda",
+     "dia": 293,
+     "inventor": "Uxío",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "refugio",
+       "objetivo": null,
+       "valor": 1.0
+      },
+      {
+       "tipo": "abrigo",
+       "objetivo": null,
+       "valor": 0.5
+      }
+     ],
+     "modelo": "estructura:casa",
+     "descripcion": "Dos techos de hojas unidos por un palo central, formando una tienda triangular portátil."
+    },
+    {
+     "nombre": "vela grande de pieles cosidas",
+     "categoria": "barco",
+     "dia": 293,
+     "inventor": "Mar",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      },
+      {
+       "tipo": "alcance",
+       "objetivo": null,
+       "valor": 2.0
+      }
+     ],
+     "modelo": "estructura:barco",
+     "descripcion": "Una vela grande hecha de varias pieles finas cosidas con fibra, montada en un palo sobre la balsa de vasijas."
+    },
+    {
+     "nombre": "vasija con dos bocas y piedra atada",
+     "categoria": "recipiente",
+     "dia": 294,
+     "inventor": "Uxío 2",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "fabricar",
+       "valor": 1.1
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Vasija de barro con dos bocas, una piedra lisa dentro que tapa un agujero y un palo atado a la piedra con fibra para levantarla sin perderla."
+    },
+    {
+     "nombre": "vasija grande enterrada con tapa atada",
+     "categoria": "recipiente",
+     "dia": 295,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "agua",
+       "valor": 0.8
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija grande de barro con boca ancha y tapa encajada atada con cuerda, enterrada hasta el borde en un hoyo fresco."
+    },
+    {
+     "nombre": "cesto de barro agujereado para vasija do",
+     "categoria": "recipiente",
+     "dia": 295,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto de barro cocido con agujeros en el fondo y los lados, con un borde que encaja en la boca de la vasija doble."
+    },
+    {
+     "nombre": "hoyo hondo con tapa de barro cocido",
+     "categoria": "almacen",
+     "dia": 295,
+     "inventor": "Uxío 2",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.8
+      }
+     ],
+     "modelo": "estructura:almacen",
+     "descripcion": "Un hoyo profundo en el suelo con las paredes revestidas de barro apisonado y una tapa ancha de barro cocido encima."
+    },
+    {
+     "nombre": "pared doble con aire para hueco fresco",
+     "categoria": "vivienda",
+     "dia": 296,
+     "inventor": "Eva",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.5
+      }
+     ],
+     "modelo": "estructura:casa",
+     "descripcion": "Dos paredes de barro y fibra paralelas con un espacio de aire entre ellas, rodeando el hueco fresco."
+    },
+    {
+     "nombre": "vasijas enterradas unidas por tubo",
+     "categoria": "recipiente",
+     "dia": 297,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": true,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:vasijas enterradas unidas por tubo",
+     "descripcion": "Dos vasijas grandes semienterradas conectadas por un tubo de barro cocido que sobresale ligeramente del suelo, con uniones selladas con barro fresco y fibra."
+    },
+    {
+     "nombre": "tapa de fibra trenzada apretada",
+     "categoria": "recipiente",
+     "dia": 297,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "agua",
+       "valor": 0.3
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Una tapa circular de fibras trenzadas muy apretadas, con un borde ligeramente sobresaliente que encaja en la boca de la vasija doble."
+    },
+    {
+     "nombre": "vasija alta con cesto colador dentro",
+     "categoria": "recipiente",
+     "dia": 299,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "recolectar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija alta de barro con boca estrecha y un caño bajo en el lateral; dentro se ve un cesto de barro con agujeros."
+    },
+    {
+     "nombre": "vasija ancha con caño bajo y tapa encaja",
+     "categoria": "recipiente",
+     "dia": 302,
+     "inventor": "Uxío 2",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "agua",
+       "valor": 0.3
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "servir agua",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Vasija de barro ancha y poco honda, con un caño bajo en un costado y una tapadera encajada con asa larga."
+    },
+    {
+     "nombre": "cesta con cuencos atados",
+     "categoria": "recipiente",
+     "dia": 304,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Una cesta de ramas con varios cuencos de barro cocido dentro, atados con fibra trenzada para que no se muevan."
+    },
+    {
+     "nombre": "fuelle de piel",
+     "categoria": "herramienta",
+     "dia": 306,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "fabricar",
+       "valor": 1.5
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Una bolsa de piel cosida con un palo como asa en la boca y una caña hueca en la punta para dirigir el aire."
+    },
+    {
+     "nombre": "montículo con fuelle",
+     "categoria": "fuego_y_cocina",
+     "dia": 306,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "cocer_barro",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "estructura:horno",
+     "descripcion": "Un montículo de barro con una boca para el fuego y una caña de fuelle metida por la boca, soplando aire al interior."
+    },
+    {
+     "nombre": "techo de ramas atadas y barro",
+     "categoria": "vivienda",
+     "dia": 308,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "estructura",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.3
+      },
+      {
+       "tipo": "refugio",
+       "objetivo": null,
+       "valor": 0.2
+      }
+     ],
+     "modelo": "estructura:casa",
+     "descripcion": "Un techo inclinado hecho de ramas atadas con fibra y cubierto de barro, colocado sobre un hueco en el suelo."
+    },
+    {
+     "nombre": "vasija doble con agujero pequeño y vasij",
+     "categoria": "recipiente",
+     "dia": 309,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.2
+      },
+      {
+       "tipo": "salud",
+       "objetivo": null,
+       "valor": 0.1
+      }
+     ],
+     "modelo": "objeto:vasija",
+     "descripcion": "Una vasija superior con un agujero pequeño en el fondo, colocada sobre una vasija ancha que recoge el agua que gotea lentamente."
+    },
+    {
+     "nombre": "red tupida entre palos cruzados",
+     "categoria": "herramienta",
+     "dia": 310,
+     "inventor": "Mar",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      },
+      {
+       "tipo": "ahorro_energia",
+       "objetivo": "transportar",
+       "valor": 0.3
+      }
+     ],
+     "modelo": "objeto:herramienta",
+     "descripcion": "Dos palos largos cruzados en el centro, con una red de fibra tupida atada a sus extremos, formando una superficie cóncava para cargar cosas."
+    },
+    {
+     "nombre": "cesto de barro agujereado que encaja en ",
+     "categoria": "recipiente",
+     "dia": 310,
+     "inventor": "Roi",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "recolectar",
+       "valor": 1.0
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto de barro cocido con agujeros en el fondo y un borde que encaja en la boca de la vasija doble."
+    },
+    {
+     "nombre": "tubo goteador de vasija a vasija",
+     "categoria": "recipiente",
+     "dia": 311,
+     "inventor": "Xabier",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "fabricar",
+       "valor": 1.1
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un tubo de barro cocido que sale del agujero de una vasija superior y llega a una vasija inferior, atado con fibra para que no se mueva."
+    },
+    {
+     "nombre": "cesta honda con barro y fibra",
+     "categoria": "recipiente",
+     "dia": 312,
+     "inventor": "Eva",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "recolectar",
+       "valor": 1.3
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": null,
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Una cesta honda tejida con ramas flexibles, con una capa de barro y fibra menuda en el interior, secada al sol."
+    },
+    {
+     "nombre": "cesta doble con barro y fibra",
+     "categoria": "recipiente",
+     "dia": 313,
+     "inventor": "Eva",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "rendimiento",
+       "objetivo": "transportar",
+       "valor": 1.5
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:cesta",
+     "descripcion": "Una cesta tejida con doble capa de ramas flexibles y una capa intermedia de barro mezclado con fibra menuda, secada al sol."
+    },
+    {
+     "nombre": "cesto de agua fresca",
+     "categoria": "recipiente",
+     "dia": 314,
+     "inventor": "Eva",
+     "origen": null,
+     "antes": [],
+     "tipo": "objeto",
+     "inedito": false,
+     "efectos": [
+      {
+       "tipo": "habilita",
+       "objetivo": "transportar",
+       "valor": 1.0
+      },
+      {
+       "tipo": "conservacion",
+       "objetivo": "comida",
+       "valor": 0.2
+      }
+     ],
+     "modelo": "objeto:recipiente",
+     "descripcion": "Un cesto de ramas entretejidas con una capa interior de barro fino mezclado con ceniza, de forma redondeada y con un asa de fibra."
     }
    ],
    "epoca": "aldeas",
@@ -8332,21 +9413,6 @@
     "autor": 8,
     "dia": 116,
     "invento": ""
-   },
-   {
-    "id": 75,
-    "tipo": "hoguera",
-    "categoria": "fuego_y_cocina",
-    "modelo": "estructura:hoguera",
-    "x": 114,
-    "y": 16,
-    "lado": "A",
-    "dueno": 5,
-    "color": null,
-    "nombre": "corro de piedras para el fuego",
-    "autor": 5,
-    "dia": 120,
-    "invento": "corro de piedras para el fuego"
    },
    {
     "id": 78,
@@ -9114,21 +10180,6 @@
     "invento": "hueco fresco para comida"
    },
    {
-    "id": 294,
-    "tipo": "hoguera",
-    "categoria": "fuego_y_cocina",
-    "modelo": "objeto:vasija",
-    "x": 30,
-    "y": 3,
-    "lado": "B",
-    "dueno": 12,
-    "color": null,
-    "nombre": "vasija tapada con brasas encima",
-    "autor": 12,
-    "dia": 237,
-    "invento": "vasija tapada con brasas encima"
-   },
-   {
     "id": 314,
     "tipo": "horno",
     "categoria": "fuego_y_cocina",
@@ -9429,21 +10480,6 @@
     "invento": "horno de barro con losa de piedra"
    },
    {
-    "id": 405,
-    "tipo": "hoguera",
-    "categoria": "fuego_y_cocina",
-    "modelo": "objeto:herramienta",
-    "x": 113,
-    "y": 3,
-    "lado": "A",
-    "dueno": "comun",
-    "color": null,
-    "nombre": "piedras que hacen fuego",
-    "autor": 13,
-    "dia": 271,
-    "invento": "piedras que hacen fuego"
-   },
-   {
     "id": 406,
     "tipo": "horno",
     "categoria": "fuego_y_cocina",
@@ -9459,21 +10495,6 @@
     "invento": "horno con losa y tapa agujereada"
    },
    {
-    "id": 411,
-    "tipo": "hoguera",
-    "categoria": "fuego_y_cocina",
-    "modelo": "estructura:hoguera",
-    "x": 132,
-    "y": 2,
-    "lado": "A",
-    "dueno": "comun",
-    "color": null,
-    "nombre": "ahumadero de carne y pescado",
-    "autor": 19,
-    "dia": 273,
-    "invento": "carne y pescado al humo"
-   },
-   {
     "id": 419,
     "tipo": "globo",
     "categoria": "transporte_aereo",
@@ -9487,21 +10508,6 @@
     "autor": 4,
     "dia": 275,
     "invento": "vasija grande atada al tronco arrastrado"
-   },
-   {
-    "id": 420,
-    "tipo": "hoguera",
-    "categoria": "fuego_y_cocina",
-    "modelo": "estructura:hoguera",
-    "x": 121,
-    "y": 35,
-    "lado": "A",
-    "dueno": "comun",
-    "color": null,
-    "nombre": "carne y pescado al humo",
-    "autor": 15,
-    "dia": 276,
-    "invento": "carne y pescado al humo"
    },
    {
     "id": 421,
@@ -9622,6 +10628,276 @@
     "autor": 14,
     "dia": 284,
     "invento": "hoyo fresco"
+   },
+   {
+    "id": 457,
+    "tipo": "horno",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:horno",
+    "x": 34,
+    "y": 30,
+    "lado": "B",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "horno con losa y tapa agujereada",
+    "autor": 20,
+    "dia": 288,
+    "invento": "horno con losa y tapa agujereada"
+   },
+   {
+    "id": 459,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 26,
+    "y": 51,
+    "lado": "B",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "hoyo fresco tapado",
+    "autor": 6,
+    "dia": 289,
+    "invento": "hoyo fresco tapado"
+   },
+   {
+    "id": 460,
+    "tipo": "horno",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:horno",
+    "x": 27,
+    "y": 30,
+    "lado": "B",
+    "dueno": 12,
+    "color": null,
+    "nombre": "hoyo ahumador con losa",
+    "autor": 12,
+    "dia": 290,
+    "invento": "hoyo ahumador con losa"
+   },
+   {
+    "id": 462,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 123,
+    "y": 39,
+    "lado": "A",
+    "dueno": 19,
+    "color": null,
+    "nombre": "hoyo hondo con barro cocido para guardar",
+    "autor": 19,
+    "dia": 290,
+    "invento": "hoyo hondo con barro cocido para guardar"
+   },
+   {
+    "id": 470,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "objeto:herramienta",
+    "x": 26,
+    "y": 32,
+    "lado": "B",
+    "dueno": 12,
+    "color": null,
+    "nombre": "cruz para colgar carne en el humo",
+    "autor": 12,
+    "dia": 293,
+    "invento": "cruz para colgar carne en el humo"
+   },
+   {
+    "id": 477,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 37,
+    "y": 34,
+    "lado": "B",
+    "dueno": 8,
+    "color": null,
+    "nombre": "hoyo hondo con tapa de barro cocido",
+    "autor": 8,
+    "dia": 295,
+    "invento": "hoyo hondo con tapa de barro cocido"
+   },
+   {
+    "id": 478,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:hoguera",
+    "x": 112,
+    "y": 60,
+    "lado": "A",
+    "dueno": 5,
+    "color": null,
+    "nombre": "carne y pescado al humo",
+    "autor": 5,
+    "dia": 296,
+    "invento": "carne y pescado al humo"
+   },
+   {
+    "id": 479,
+    "tipo": "horno",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:horno",
+    "x": 31,
+    "y": 43,
+    "lado": "B",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "horno con base de piedras y losa plana",
+    "autor": 14,
+    "dia": 296,
+    "invento": "horno con base de piedras y losa plana"
+   },
+   {
+    "id": 481,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 34,
+    "y": 35,
+    "lado": "B",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "hueco fresco para comida",
+    "autor": 18,
+    "dia": 296,
+    "invento": "hueco fresco para comida"
+   },
+   {
+    "id": 489,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:hoguera",
+    "x": 121,
+    "y": 35,
+    "lado": "A",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "ahumadero junto al río",
+    "autor": 19,
+    "dia": 298,
+    "invento": "carne y pescado al humo"
+   },
+   {
+    "id": 492,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "objeto:recipiente",
+    "x": 119,
+    "y": 30,
+    "lado": "A",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "secadero de pescado al sol",
+    "autor": 7,
+    "dia": 302,
+    "invento": "pescado seco al sol"
+   },
+   {
+    "id": 498,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 127,
+    "y": 35,
+    "lado": "A",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "hoyo hondo con barro cocido para guardar",
+    "autor": 19,
+    "dia": 305,
+    "invento": "hoyo hondo con barro cocido para guardar"
+   },
+   {
+    "id": 501,
+    "tipo": "horno",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:horno",
+    "x": 30,
+    "y": 31,
+    "lado": "B",
+    "dueno": 16,
+    "color": null,
+    "nombre": "montículo con fuelle",
+    "autor": 16,
+    "dia": 306,
+    "invento": "montículo con fuelle"
+   },
+   {
+    "id": 503,
+    "tipo": "casa",
+    "categoria": "vivienda",
+    "modelo": null,
+    "x": 34,
+    "y": 33,
+    "lado": "B",
+    "dueno": 18,
+    "color": null,
+    "nombre": "pared baja de barro y fibra alrededor de",
+    "autor": 18,
+    "dia": 307,
+    "invento": ""
+   },
+   {
+    "id": 505,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:hoguera",
+    "x": 131,
+    "y": 31,
+    "lado": "A",
+    "dueno": 17,
+    "color": null,
+    "nombre": "pescado colgado al humo",
+    "autor": 17,
+    "dia": 308,
+    "invento": "pescado colgado al humo"
+   },
+   {
+    "id": 508,
+    "tipo": "hoguera",
+    "categoria": "fuego_y_cocina",
+    "modelo": "estructura:hoguera",
+    "x": 108,
+    "y": 33,
+    "lado": "A",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "ahumador para la carne y el pescado",
+    "autor": 15,
+    "dia": 310,
+    "invento": "carne y pescado al humo"
+   },
+   {
+    "id": 514,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "estructura:almacen",
+    "x": 31,
+    "y": 38,
+    "lado": "B",
+    "dueno": "comun",
+    "color": null,
+    "nombre": "hueco fresco para guardar comida",
+    "autor": 14,
+    "dia": 313,
+    "invento": "hueco fresco para guardar comida"
+   },
+   {
+    "id": 515,
+    "tipo": "almacen",
+    "categoria": "almacen",
+    "modelo": "objeto:saco",
+    "x": 36,
+    "y": 36,
+    "lado": "B",
+    "dueno": 8,
+    "color": null,
+    "nombre": "haz de leña atado",
+    "autor": 8,
+    "dia": 314,
+    "invento": "haz de leña atado"
    }
   ],
   "campos": [
@@ -9654,6 +10930,11 @@
     37,
     7,
     "B"
+   ],
+   [
+    37,
+    37,
+    "B"
    ]
   ]
  },
@@ -9661,190 +10942,220 @@
   [
    32,
    1,
-   10
-  ],
-  [
-   25,
-   12,
-   2
+   6
   ],
   [
    36,
    3,
-   6
-  ],
-  [
-   127,
-   4,
-   1
-  ],
-  [
-   30,
-   0,
    3
-  ],
-  [
-   33,
-   2,
-   3
-  ],
-  [
-   30,
-   2,
-   4
   ],
   [
    26,
    22,
-   8
+   5
   ],
   [
    26,
    20,
-   10
-  ],
-  [
-   125,
-   9,
-   1
+   7
   ],
   [
    34,
    5,
-   7
-  ],
-  [
-   124,
-   2,
-   3
-  ],
-  [
-   127,
-   8,
-   3
-  ],
-  [
-   130,
-   13,
-   3
-  ],
-  [
-   128,
-   0,
    4
-  ],
-  [
-   111,
-   8,
-   4
-  ],
-  [
-   114,
-   8,
-   2
-  ],
-  [
-   37,
-   22,
-   3
   ],
   [
    38,
    8,
-   6
-  ],
-  [
-   113,
-   3,
-   4
+   2
   ],
   [
    132,
    2,
-   5
-  ],
-  [
-   35,
-   8,
    2
-  ],
-  [
-   133,
-   3,
-   3
-  ],
-  [
-   133,
-   33,
-   1
   ],
   [
    37,
    48,
-   7
+   3
   ],
   [
    130,
    33,
-   5
-  ],
-  [
-   30,
-   30,
-   6
-  ],
-  [
-   129,
-   39,
    1
+  ],
+  [
+   30,
+   30,
+   2
   ],
   [
    130,
    34,
-   6
+   2
   ],
   [
    28,
    32,
-   5
-  ],
-  [
-   35,
-   38,
-   1
-  ],
-  [
-   123,
-   52,
-   3
+   10
   ],
   [
    26,
    52,
-   3
-  ],
-  [
-   30,
-   32,
-   1
+   11
   ],
   [
    124,
    32,
-   4
+   3
   ],
   [
    127,
    34,
-   6
+   9
+  ],
+  [
+   28,
+   30,
+   1
+  ],
+  [
+   25,
+   54,
+   5
   ],
   [
    36,
-   45,
+   36,
+   8
+  ],
+  [
+   110,
+   34,
+   6
+  ],
+  [
+   113,
+   61,
+   4
+  ],
+  [
+   112,
+   60,
+   4
+  ],
+  [
+   34,
+   35,
+   4
+  ],
+  [
+   110,
+   60,
+   1
+  ],
+  [
+   121,
+   32,
+   5
+  ],
+  [
+   26,
+   50,
+   7
+  ],
+  [
+   35,
+   38,
+   3
+  ],
+  [
+   117,
+   34,
+   4
+  ],
+  [
+   27,
+   50,
+   4
+  ],
+  [
+   110,
+   32,
+   6
+  ],
+  [
+   26,
+   30,
+   6
+  ],
+  [
+   109,
+   32,
+   7
+  ],
+  [
+   26,
+   31,
+   6
+  ],
+  [
+   25,
+   42,
+   4
+  ],
+  [
+   123,
+   31,
+   1
+  ],
+  [
+   22,
+   40,
    2
+  ],
+  [
+   108,
+   33,
+   4
+  ],
+  [
+   32,
+   41,
+   1
+  ],
+  [
+   130,
+   43,
+   5
+  ],
+  [
+   36,
+   33,
+   1
+  ],
+  [
+   33,
+   32,
+   1
+  ],
+  [
+   31,
+   38,
+   3
+  ],
+  [
+   128,
+   30,
+   1
+  ],
+  [
+   127,
+   32,
+   1
   ]
  ],
  "contacto": false,
- "inicio_dia": 1795210309.038841,
+ "inicio_dia": 1795296727.5476727,
  "segundos_dia": 2880.0
 }

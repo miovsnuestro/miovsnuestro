@@ -1,16 +1,18 @@
 {
-  "hora": 1795211702.6591084,
-  "dia": 284,
-  "retraso_min": 23.2,
+  "hora": 1795298101.8171208,
+  "dia": 314,
+  "retraso_min": 22.9,
   "web": "ok",
-  "saldo_ia": 4.17,
-  "disco_libre_gb": 96.3,
+  "saldo_ia": 2.36,
+  "disco_libre_gb": 96.1,
   "copia_horas": 18.9,
-  "copia_mb": 8.3,
-  "copias_guardadas": 10,
+  "copia_mb": 11.5,
+  "copias_guardadas": 11,
   "miovsnuestro-motor": "activo",
   "miovsnuestro-bot": "activo",
   "miovsnuestro-entrevistas": "activo",
-  "ultimo_reel_horas": 11.8,
-  "problemas": []
+  "ultimo_reel_horas": 7.8,
+  "problemas": [
+    "Queda poco saldo en DeepSeek: 2.36 $. Recarga para que no se pare la IA."
+  ]
 }
